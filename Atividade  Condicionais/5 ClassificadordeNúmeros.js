@@ -1,0 +1,7 @@
+let  numero = 5;
+
+if(numero % 2 === 0){
+    console.log("este numero e par!");
+} else {
+    console.log("este numero e impar!");
+}
